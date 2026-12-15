@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "jumpcloud-ai-gateway": {
+      "url": "https://ai.jumpcloud.com/mcp"
+    }
+  }
+}
