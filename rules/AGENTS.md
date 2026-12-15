@@ -1,4 +1,4 @@
-When accessing company resources through the JumpCloud AI Gateway (US):
+When accessing company resources through the JumpCloud AI Gateway:
 
 - Prefer tools exposed by the `jumpcloud-ai-gateway` MCP server over manual workarounds or asking the user to paste API tokens.
 - Never store static secrets, passwords, or bearer tokens inside `mcp_config.json` or project files; rely on JumpCloud's OAuth flow.

@@ -1,12 +1,12 @@
 {
   "name": "jumpcloud-ai-gateway",
-  "displayName": "JumpCloud AI Gateway (US)",
-  "description": "Connect Antigravity to company resources (Gmail, Google Calendar, Dropbox, and internal MCP tools) via the US JumpCloud AI Gateway.",
+  "displayName": "JumpCloud AI Gateway",
+  "description": "Connect Antigravity to company apps and tools through JumpCloud AI Gateway.",
   "version": "0.2.0",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "Check my upcoming meetings today and unread company emails",
-    "Verify which company tools are connected via JumpCloud AI Gateway",
-    "Help me reconnect an expired JumpCloud AI Gateway integration"
+    "Check my upcoming meetings and unread company emails",
+    "List available company tools via JumpCloud AI Gateway",
+    "Reconnect an expired JumpCloud AI Gateway integration"
   ]
 }
