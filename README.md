@@ -2,6 +2,8 @@
 
 An Antigravity plugin for JumpCloud AI Gateway.
 
+![JumpCloud AI Gateway](assets/preview.png)
+
 ## Quick Start
 
 ### 1. Install the Plugin
@@ -14,7 +16,7 @@ Install the Antigravity plugin from https://github.com/KLGOooo/jumpcloud-ai-gate
 
 ### 2. Sign In & Authorize in JumpCloud
 
-Open **Additional Options (...) > MCP Servers** (or **Settings > Customizations**) in Antigravity, click **Authenticate** on `jumpcloud-ai-gateway`, and sign in with your company account to authorize access in JumpCloud.
+Open **Plugins > jumpcloud-ai-gateway > Accounts** (or **MCP Servers**) in Antigravity, click **Authenticate**, and sign in with your company account to authorize access in JumpCloud.
 
 ### 3. Paste the Verification Code
 
